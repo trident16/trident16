@@ -3,7 +3,7 @@
 Java developer building backend services with **Spring Boot, REST APIs and Kafka**.
 I like clean, well-tested code and systems that hold up in production.
 
-- 🔭 Currently working on backend services at **Matic Robots**
+- 🔭 Currently working at **Matic Robots**
 - 🎓 M.S. in Information Technology, **Arizona State University**
 - 💼 Open to **Java Developer / Software Engineer** roles
 

@@ -1,6 +1,6 @@
 ## Hi, I'm Tarun 👋
 
-Java developer building backend services with **Spring Boot, REST APIs and Kafka**.
+Java developer building backend services with **Spring Boot, REST APIs and Kafka**, and AI features with **LLMs and RAG**.
 I like clean, well-tested code and systems that hold up in production.
 
 - 🔭 Currently working at **Matic Robots**
@@ -9,14 +9,19 @@ I like clean, well-tested code and systems that hold up in production.
 
 ### 🛠 Tech stack
 
-**Languages & frameworks:** Java 17 · Spring Boot · Spring Security · Spring Data · Spring Batch · Hibernate  
+**Languages & frameworks:** Java 17 · Spring Boot · Spring Security · Spring Data · Spring Batch · Hibernate · Python  
+**AI / ML:** RAG · LLMs · Hugging Face · FAISS · Streamlit · Machine Learning · NLP  
 **Data & messaging:** MongoDB · PostgreSQL · MySQL · Apache Kafka  
 **DevOps & cloud:** Docker · AWS · OpenShift · Jenkins · GitHub Actions  
-**Testing:** JUnit 5 · Mockito · MockMvc
+**Testing:** JUnit 5 · Mockito · MockMvc · pytest
 
-### 📌 Featured project
+### 📌 Featured projects
 
-**[Inventory Event Service](https://github.com/trident16/inventory-event-service)**: inventory tracking API with JWT auth and role-based access, MongoDB storage, and Kafka events that trigger low-stock alerts. Includes optimistic locking, idempotent consumers, Docker Compose and CI.
+**[Inventory Event Service](https://github.com/trident16/inventory-event-service)** (Java · Spring Boot · Kafka · MongoDB)  
+Inventory API with JWT auth and role-based access, plus Kafka events that trigger low-stock alerts. Includes optimistic locking, idempotent consumers, Docker Compose and CI.
+
+**[insight.ai](https://github.com/trident16/insight-ai)** (Python · RAG · Hugging Face · FAISS · Streamlit)  
+Chat with your documents. Retrieval-augmented generation with cited answers, and it refuses instead of guessing when the answer isn't in the documents.
 
 ### 📫 Reach me
 

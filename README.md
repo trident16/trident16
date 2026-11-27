@@ -10,7 +10,7 @@ I like clean, well-tested code and systems that hold up in production.
 ### 🛠 Tech stack
 
 **Languages & frameworks:** Java 17 · Spring Boot · Spring Security · Spring Data · Spring Batch · Hibernate · Python  
-**AI / ML:** RAG · LLMs · Hugging Face · FAISS · Streamlit · Machine Learning · NLP  
+**AI / ML:** RAG · LLMs · Hugging Face · FAISS · Streamlit · scikit-learn · pandas · Machine Learning · NLP  
 **Data & messaging:** MongoDB · PostgreSQL · MySQL · Apache Kafka  
 **DevOps & cloud:** Docker · AWS · OpenShift · Jenkins · GitHub Actions  
 **Testing:** JUnit 5 · Mockito · MockMvc · pytest
@@ -22,6 +22,9 @@ Inventory API with JWT auth and role-based access, plus Kafka events that trigge
 
 **[insight.ai](https://github.com/trident16/insight-ai)** (Python · RAG · Hugging Face · FAISS · Streamlit)  
 Chat with your documents. Retrieval-augmented generation with cited answers, and it refuses instead of guessing when the answer isn't in the documents.
+
+**[CKD Prediction](https://github.com/trident16/ckd-prediction)** (Python · scikit-learn · pandas)  
+Predicts chronic kidney disease from routine lab tests. Cleans a messy real-world dataset, compares models with leakage-free cross-validation, and checks stability across 10 splits (99.4% mean accuracy).
 
 ### 📫 Reach me
 

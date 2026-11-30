@@ -1,6 +1,6 @@
 ## Hi, I'm Tarun 👋
 
-Java developer building backend services with **Spring Boot, REST APIs and Kafka**, and AI features with **LLMs and RAG**.
+Software developer building backend services with **Spring Boot, REST APIs and Kafka**, and AI features with **LLMs and RAG**.
 I like clean, well-tested code and systems that hold up in production.
 
 - 🔭 Currently working at **Matic Robots**

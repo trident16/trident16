@@ -1,15 +1,16 @@
 ## Hi, I'm Tarun 👋
 
-Software developer building backend services with **Spring Boot, REST APIs and Kafka**, and AI features with **LLMs and RAG**.
+Backend engineer focused on **AI and LLM applications**. I build services in **Java and Python** with **Spring Boot, REST APIs and Kafka**, and AI features with **LLMs and RAG**.
 I like clean, well-tested code and systems that hold up in production.
 
 - 🔭 Currently working at **Matic Robots**
 - 🎓 M.S. in Information Technology, **Arizona State University**
-- 💼 Open to **Java Developer / Software Engineer** roles
+- 💼 Open to **Backend Engineer / Software Engineer** roles, including teams building AI products
+- 🌐 Portfolio: [trident16.github.io](https://trident16.github.io)
 
 ### 🛠 Tech stack
 
-**Languages & frameworks:** Java 17 · Spring Boot · Spring Security · Spring Data · Spring Batch · Hibernate · Python  
+**Languages & frameworks:** Java 17 · Python · Spring Boot · Spring Security · Spring Data · Spring Batch · Hibernate  
 **AI / ML:** RAG · LLMs · Hugging Face · FAISS · Streamlit · scikit-learn · pandas · Machine Learning · NLP  
 **Data & messaging:** MongoDB · PostgreSQL · MySQL · Apache Kafka  
 **DevOps & cloud:** Docker · AWS · OpenShift · Jenkins · GitHub Actions  
